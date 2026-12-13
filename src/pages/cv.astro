@@ -12,51 +12,64 @@ import Base from '../layouts/Base.astro';
       <div class="cv-entry">
         <div class="cv-header">
           <div>
-            <strong>Instituto Superior Técnico, ULisboa</strong>
-            <span class="cv-role">Master of Computer Science and Engineering</span>
+            <strong>Instituto Superior Técnico, Universidade de Lisboa</strong>
+            <span class="cv-role">Master of Science (MSc) in Computer Science and Engineering</span>
           </div>
-          <span class="cv-date">2023 — 2025<br /><span class="cv-location">Lisbon</span></span>
+          <span class="cv-date">Sep 2023 — Jul 2025<br /><span class="cv-location">Lisbon, Portugal</span></span>
         </div>
-        <p><em>Courses:</em> Deep Learning, Natural Language Processing, Computer Vision, Reinforcement Learning, Computational Statistics, Formal Software Specification, Software Architecture, Data Science, Information Visualization.</p>
+        <p><em>Overall grade:</em> 18/20 (academic excellence award) &middot; <em>Thesis grade:</em> 20/20</p>
         <p><em>Thesis:</em> Towards Reliable Counterfactual Fairness Audits in Real-World Machine Learning Applications. Advised by Prof. Chrysoula Zerva and Dr. André Carreiro.</p>
-        <p><em>Thesis Grade:</em> 20/20 &middot; <em>Overall Grade:</em> 18/20</p>
+        <p><em>Courses:</em> Deep Learning, Natural Language Processing, Computer Vision, Reinforcement Learning, Computational Statistics, Formal Software Specification, Software Architecture, Data Science, Information Visualization.</p>
       </div>
 
       <div class="cv-entry">
         <div class="cv-header">
           <div>
-            <strong>Escola Politécnica da USP</strong>
-            <span class="cv-role">Undergraduate in Electrical Engineering</span>
+            <strong>Escola Politécnica da Universidade de São Paulo (USP)</strong>
+            <span class="cv-role">Bachelor’s Degree in Electrical Engineering</span>
           </div>
-          <span class="cv-date">2020 — 2025<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Mar 2020 — Dec 2025<br /><span class="cv-location">São Paulo, Brazil</span></span>
         </div>
-        <p><em>Selected courses:</em> Systems and Signals, Statistical Signal Processing, Audio and Image Processing, Numerical Methods and Applications, Design and Implementation of Intelligent Electronic Systems.</p>
+        <p><em>Courses:</em> Systems and Signals, Statistical Signal Processing, Audio and Image Processing, Numerical Methods and Applications, Design and Implementation of Intelligent Electronic Systems.</p>
       </div>
     </section>
 
     <section class="cv-section">
       <h2>Experience</h2>
+
       <div class="cv-entry">
         <div class="cv-header">
           <div>
             <strong>Dell Technologies</strong>
             <span class="cv-role">Data Scientist</span>
           </div>
-          <span class="cv-date">Mar 2026 — Today<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Mar 2026 — Present</span>
         </div>
+        <ul>
+          <li>Working on how to build trustworthy enterprise agentic applications. Topics:
+            <ul>
+              <li>Standardized reliability metrics for agentic systems</li>
+              <li>Confidence metrics for Natural Language to SQL systems</li>
+              <li>How to measure ambiguity and underspecification in natural language</li>
+              <li>Information loss given context compression for long-horizon agents</li>
+              <li>Calibration of System One decision models</li>
+            </ul>
+          </li>
+          <li>Submitted seven patents for internal review by the patent committee.</li>
+        </ul>
       </div>
+
       <div class="cv-entry">
         <div class="cv-header">
           <div>
             <strong>Laplace AI</strong>
-            <span class="cv-role">Cofounder and CTO</span>
+            <span class="cv-role">CTO</span>
           </div>
-          <span class="cv-date">Jun 2025 — Jan 2026<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Jun 2025 — Jan 2026<br /><span class="cv-location">São Paulo, Brazil</span></span>
         </div>
         <ul>
-          <li>Co-founded a logistics tech startup focused on optimizing middle-mile supply chain operations through predictive modeling and vehicle allocation.</li>
-          <li>Led the technical roadmap from ideation to deployment, delivering a high-stakes predictive solution for a major Brazilian carrier within a 3-month deadline.</li>
-          <li>Bridged engineering and business value by communicating technical solutions to non-technical stakeholders.</li>
+          <li>Co-founded a logistics tech startup optimizing middle-mile supply chain operations through predictive modeling and vehicle allocation.</li>
+          <li>Led the technical roadmap from ideation to deployment of a predictive solution for a major Brazilian freight carrier.</li>
         </ul>
       </div>
 
@@ -66,12 +79,12 @@ import Base from '../layouts/Base.astro';
             <strong>Fraunhofer</strong>
             <span class="cv-role">Researcher</span>
           </div>
-          <span class="cv-date">Aug 2024 — Jun 2025<br /><span class="cv-location">Lisbon</span></span>
+          <span class="cv-date">Aug 2024 — Jun 2025<br /><span class="cv-location">Lisbon, Portugal</span></span>
         </div>
         <ul>
-          <li>Developed an extension to Counterfactual Fairness that relaxes the causal graph requirement and measures uncertainty due to causal assumptions. Presented at ECML PKDD 2025 Bias Workshop.</li>
-          <li>Proposed desiderata for counterfactuals for Counterfactual Fairness inspired by synthetic data generation literature.</li>
-          <li>Introduced benchmark strategies for Causal Discovery algorithms with more realistic mechanisms and domain knowledge constraints.</li>
+          <li>Proposed desiderata for counterfactuals in Counterfactual Fairness, inspired by the synthetic data generation literature. Published at ACM FAccT 2026.</li>
+          <li>Developed an extension to Counterfactual Fairness that relaxes the causal graph requirement and measures the uncertainty due to causal assumptions. Published at the ECML PKDD 2025 Bias Workshop.</li>
+          <li>Introduced benchmark strategies for causal discovery algorithms that incorporate more realistic mechanisms and domain knowledge constraints.</li>
           <li>Worked with causal diffusion models and causal autoregressive normalizing flows.</li>
         </ul>
       </div>
@@ -82,9 +95,11 @@ import Base from '../layouts/Base.astro';
             <strong>Teya</strong>
             <span class="cv-role">Data Analyst</span>
           </div>
-          <span class="cv-date">Mar 2024 — Aug 2024<br /><span class="cv-location">Lisbon</span></span>
+          <span class="cv-date">Mar 2024 — Aug 2024<br /><span class="cv-location">Lisbon, Portugal</span></span>
         </div>
-        <p>Developed business insights and automated processes using Python and SQL for invoicing, billing, reconciliation, safeguarding, deferrals, and FP&A in the acquiring sector.</p>
+        <ul>
+          <li>Developed business insights and automated processes using Python and SQL for invoicing, billing, reconciliation, safeguarding, deferrals and FP&amp;A in the acquiring sector.</li>
+        </ul>
       </div>
 
       <div class="cv-entry">
@@ -93,22 +108,24 @@ import Base from '../layouts/Base.astro';
             <strong>Visagio</strong>
             <span class="cv-role">Consultant</span>
           </div>
-          <span class="cv-date">Apr 2023 — Aug 2023<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Apr 2023 — Aug 2023<br /><span class="cv-location">São Paulo, Brazil</span></span>
         </div>
-        <p>Produced business insight using Python in the Order to Cash chain in the food sector, to reduce transportation costs.</p>
+        <ul>
+          <li>Produced business insights with Python in the food-sector Order to Cash chain to reduce transportation costs.</li>
+        </ul>
       </div>
 
       <div class="cv-entry">
         <div class="cv-header">
           <div>
-            <strong>Poli — USP</strong>
-            <span class="cv-role">Researcher</span>
+            <strong>Escola Politécnica da USP</strong>
+            <span class="cv-role">Undergraduate Researcher</span>
           </div>
-          <span class="cv-date">Jun 2022 — Sep 2023<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Jun 2022 — Sep 2023<br /><span class="cv-location">São Paulo, Brazil</span></span>
         </div>
         <ul>
-          <li>Developed control systems to analyze the frequency response of transducers in lung ventilators.</li>
-          <li>Co-developed a neonatal lung simulator with variable compliance.</li>
+          <li>Developed control systems to analyze the frequency response of transducers in lung ventilators. Published at the 12th Brazilian Metrology Congress.</li>
+          <li>Co-developed a neonatal lung simulator with variable compliance. Published at the XXVIII Brazilian Congress of Biomedical Engineering.</li>
         </ul>
       </div>
 
@@ -116,11 +133,13 @@ import Base from '../layouts/Base.astro';
         <div class="cv-header">
           <div>
             <strong>Poli Júnior</strong>
-            <span class="cv-role">Manager of the Technology and Innovation Centre</span>
+            <span class="cv-role">Technology and Innovation Centre Manager</span>
           </div>
-          <span class="cv-date">Jun 2021 — Dec 2021<br /><span class="cv-location">São Paulo</span></span>
+          <span class="cv-date">Jun 2021 — Dec 2021<br /><span class="cv-location">São Paulo, Brazil</span></span>
         </div>
-        <p>Led a 32-member team for the development of 49 projects of web and mobile applications. Semester revenue of BRL 730k (EUR 117k).</p>
+        <ul>
+          <li>Led a 32-member team delivering 49 web and mobile application projects, with semester revenue of BRL 730k.</li>
+        </ul>
       </div>
     </section>
 
@@ -128,7 +147,11 @@ import Base from '../layouts/Base.astro';
       <h2>Publications</h2>
 
       <div class="cv-entry">
-        <p><strong>D. Valério</strong>, C. Zerva, M. Pinto, R. Santos, A. Carreiro. <em>Counterfactual Fairness with Graph Uncertainty.</em> Proceedings of the 5th Workshop on Bias and Fairness in AI at ECML PKDD, 2025.</p>
+        <p><strong>D. Valério</strong>, A. Carreiro, C. Zerva. <em>Counterfactuals for Bias Audits should be Plausible, Diverse, and Faithful.</em> ACM Conference on Fairness, Accountability, and Transparency (FAccT), 2026.</p>
+      </div>
+
+      <div class="cv-entry">
+        <p><strong>D. Valério</strong>, C. Zerva, M. Pinto, R. Santos, A. Carreiro. <em>Counterfactual Fairness with Graph Uncertainty.</em> Workshop on Bias and Fairness in AI, European Conference on Machine Learning and Principles and Practice of Knowledge Discovery in Databases (ECML PKDD), 2025.</p>
       </div>
 
       <div class="cv-entry">
@@ -148,28 +171,65 @@ import Base from '../layouts/Base.astro';
           <div>
             <strong>Voice-Over Vision</strong>
           </div>
-          <span class="cv-date">Apr 2024 — May 2024 &middot; Lisbon</span>
+          <span class="cv-date">Apr 2024 — May 2024<br /><span class="cv-location">Lisbon, Portugal</span></span>
         </div>
-        <p>Co-developed Voice-Over Vision using LLMs and video processing to create real-time, contextualized audio descriptions for YouTube videos. Designed to improve web accessibility for visually impaired users. Won 2 hackathons.</p>
+        <ul>
+          <li>Co-developed a tool using LLMs and video processing to generate real-time, contextualized audio descriptions of YouTube videos, improving web accessibility for visually impaired users. Won 2 hackathons.</li>
+          <li>Code: <a href="https://github.com/voice-over-vision">github.com/voice-over-vision</a></li>
+        </ul>
       </div>
 
+      <div class="cv-entry">
+        <div class="cv-header">
+          <div>
+            <strong>papermd</strong>
+          </div>
+        </div>
+        <ul>
+          <li>CLI tool to convert papers into Markdown, JSON or text for LLM agents.</li>
+          <li>Code: <a href="https://github.com/DaviGiordano/papermd">github.com/DaviGiordano/papermd</a></li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-header">
+          <div>
+            <strong>reps</strong>
+          </div>
+        </div>
+        <ul>
+          <li>Spaced repetition app that stores flashcards as plain Markdown files and schedules reviews with FSRS.</li>
+          <li>Code: <a href="https://github.com/DaviGiordano/reps">github.com/DaviGiordano/reps</a></li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-header">
+          <div>
+            <strong>arXiv Digest</strong>
+          </div>
+        </div>
+        <ul>
+          <li>Web app that creates custom arXiv paper feeds, weekly scheduled runs, deduplication and RSS/Atom output.</li>
+          <li>Code: <a href="https://github.com/DaviGiordano/arxiv-digest">github.com/DaviGiordano/arxiv-digest</a></li>
+        </ul>
+      </div>
+
+      <div class="cv-entry">
+        <div class="cv-header">
+          <div>
+            <strong>Machine Learning Portfolio</strong>
+          </div>
+        </div>
+        <ul>
+          <li>Projects on deep learning, causal discovery, causal inference, cloud computing, computer vision, reinforcement learning, retrieval-augmented generation (RAG) and natural language processing.</li>
+          <li>Code: <a href="https://github.com/DaviGiordano">github.com/DaviGiordano</a></li>
+        </ul>
+      </div>
     </section>
 
     <section class="cv-section">
-      <h2>Awards &amp; Certifications</h2>
-
-      <ul class="cv-awards">
-        <li><span class="cv-date-inline">Jun 2025</span> 3rd place: Poster competition at the Center for Responsible AI, Coimbra</li>
-        <li><span class="cv-date-inline">Oct 2024</span> AI track — unite! Research School, Grenoble</li>
-        <li><span class="cv-date-inline">May 2024</span> 2nd place: Microsoft Hackathon (RAG protection from adversarial attacks)</li>
-        <li><span class="cv-date-inline">Apr 2024</span> Best System Design — Burning Heroes Hackathon (Voice-Over Vision)</li>
-        <li><span class="cv-date-inline">Feb 2024</span> 1st place: Winter Hackathon — NOVA University (Voice-Over Vision)</li>
-        <li><span class="cv-date-inline">Nov 2023</span> Edge Cloud Computing Principles — Athens program, Télécom Paris</li>
-      </ul>
-    </section>
-
-    <section class="cv-section">
-      <h2>Research Presentations</h2>
+      <h2>Talks</h2>
 
       <div class="cv-entry">
         <div class="cv-header">
@@ -178,16 +238,41 @@ import Base from '../layouts/Base.astro';
           </div>
           <span class="cv-date">Apr 2025</span>
         </div>
-        <p>Workshop on Fairness in AI by the Center for Responsible AI (CRAI).</p>
+        <p>Workshop on Fairness in AI, Center for Responsible AI (CRAI).</p>
       </div>
     </section>
 
     <section class="cv-section">
+      <h2>Awards</h2>
+
+      <ul class="cv-awards">
+        <li><span class="cv-date-inline">Jun 2025</span> 3rd Place, Poster Competition, Center for Responsible AI, Coimbra, Portugal</li>
+        <li><span class="cv-date-inline">May 2024</span> 2nd Place, Microsoft Hackathon: RAG protection from adversarial attacks</li>
+        <li><span class="cv-date-inline">Apr 2024</span> Best System Design, Burning Heroes Hackathon: Voice-Over Vision</li>
+        <li><span class="cv-date-inline">Feb 2024</span> 1st Place, Winter Hackathon, NOVA University Lisbon: Voice-Over Vision</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
+      <h2>Certifications &amp; Training</h2>
+
+      <ul class="cv-awards">
+        <li><span class="cv-date-inline">Oct 2024</span> Artificial Intelligence Track, unite! Research School, Grenoble, France</li>
+        <li><span class="cv-date-inline">Nov 2023</span> Edge Cloud Computing Principles, ATHENS Programme, Télécom Paris</li>
+        <li><span class="cv-date-inline"></span> Cambridge Certificate of Proficiency in English (CPE), Grade A (C2)</li>
+      </ul>
+    </section>
+
+    <section class="cv-section">
       <h2>Skills</h2>
+
       <div class="cv-skills">
-        <p><strong>Programming:</strong> Python (PyTorch, Sklearn, Pandas), C/C++, Java</p>
-        <p><strong>DevOps:</strong> AWS, Docker, Terraform, Bash</p>
-        <p><strong>Machine Learning:</strong> Deep Learning, Causal Inference, Causal Discovery</p>
+        <p><strong>Programming:</strong> Python, SQL, Bash</p>
+        <p><strong>Machine Learning &amp; AI:</strong> Deep Learning, Natural Language Processing (NLP), Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI, Uncertainty Quantification, Computer Vision, Reinforcement Learning, Diffusion Models, Normalizing Flows, Predictive Modeling</p>
+        <p><strong>Causality &amp; Responsible AI:</strong> Causal Inference, Causal Discovery, Counterfactual Fairness, Bias Auditing, AI Fairness</p>
+        <p><strong>Libraries:</strong> PyTorch, scikit-learn, pandas</p>
+        <p><strong>Cloud &amp; DevOps:</strong> AWS, Docker</p>
+        <p><strong>Languages:</strong> Portuguese (native), English (C2, Cambridge CPE Grade A)</p>
       </div>
     </section>
 
